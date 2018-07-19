@@ -1,7 +1,6 @@
 There are many people out there who love makeup but are too scared to put it on daily just because of the idea that they might ruin it. The big date night, or a party or any other major celebration is approaching and here you are too worried about your looks.  In such instances, it is mandatory to hire a makeup artist Hyderabad to enhance the looks. 
 
 If you are such a person then there are some things that you have to know about working with a makeup artist.
-
 **Never Fall For Instagram Photos**
 This is the biggest blunder that most of the people out there do. There are many models that do pay promotions for the beauticians. Do not fall for that. Do a lot more research than just scrolling Instagram. It is even better if you try to get real references. You will know a lot more things while doing the offline research.
 **Get Inspired**
